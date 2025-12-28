@@ -87,6 +87,6 @@ The response will look something like this:
 
 ## License
 
-[MIT](https://github.com/hvsr-uw/API_demo/LICENSE)
+[MIT](https://github.com/hvsr-uw/API_demo/blob/main/LICENSE)
 
 
