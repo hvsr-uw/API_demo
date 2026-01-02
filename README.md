@@ -2,6 +2,8 @@
 
 # Web API Demo
 
+Checkout Story on [Medium](https://medium.com/@harshrathore1098/i-built-a-c-api-to-test-a-question-why-do-some-backends-stay-clean-and-others-fall-apart-070148c97922?postPublishedType=initial)
+
 This is a sample web API project using ASP.NET Core and Entity Framework. It allows you to create, read, update and delete (CRUD) todo items from a PostgreSQL database. For testing, the InMemory database can be used.
 
 The project demonstrates how to use ASP.NET Core MVC controllers to handle HTTP requests and responses, how to use Entity Framework Core as an object-relational mapper (ORM) to interact with the database.
